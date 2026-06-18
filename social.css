@@ -1,0 +1,101 @@
+.inter-uniquifier {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400px;
+  font-style: normal;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+}
+#card{
+    border: none;
+    padding: 20px;
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(0, 0%, 12%);
+    color: white;
+    border-radius: 10px;
+}
+#social-links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+}
+#social-links a{
+    text-decoration: none;
+    background-color: hsl(0, 0%, 20%);
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight:600;
+    padding: 20px;
+    width: 220%;
+    color: white;
+    border-radius: 10px;
+
+}
+#img{
+    border-radius: 50%;
+    width: 110px;
+    height: 110px;
+    margin-top: 20px;
+}
+#social-links a:hover{
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+}
+body{
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px;
+    min-height: 100vh;
+    
+}
+#bio{
+    text-align: center;
+    padding: 5px;
+    font-size: large;
+    margin-bottom: 20px;
+}
+#location {
+    color: hsl(75, 94%, 57%);
+    font-size: 15px;
+    margin-top: 5px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+#footer {
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    
+}
+#name {
+    font-size: 28px;
+    margin: 10px;
+    font-weight: 450;
+    margin-top: 28px;
+}
+@media screen and (max-width: 480px) {
+    #card {
+        width: 100%;
+    }
+}
+@media screen and (max-width: 780px) {
+    #card {
+        width: 100%;
+    }
+}
